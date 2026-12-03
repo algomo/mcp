@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.algomo/algomo",
+  "title": "Algomo",
+  "description": "Set up and run Algomo's AI customer service and sales agent from your AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.algomo.com/docs/mcp/connect",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.algomo.com/mcp" }
+  ]
+}
