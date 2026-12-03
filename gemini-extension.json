@@ -1,0 +1,10 @@
+{
+  "name": "algomo",
+  "version": "1.0.0",
+  "description": "Configure and run Algomo's AI customer service and sales agent from your assistant",
+  "mcpServers": {
+    "algomo": {
+      "httpUrl": "https://mcp.algomo.com/mcp"
+    }
+  }
+}

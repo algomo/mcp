@@ -1,0 +1,19 @@
+{
+  "name": "algomo",
+  "owner": {
+    "name": "Algomo",
+    "url": "https://www.algomo.com"
+  },
+  "metadata": {
+    "description": "Algomo plugins for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "algomo",
+      "source": "./",
+      "description": "Configure and run Algomo's AI customer service and sales agent from your assistant",
+      "category": "productivity",
+      "homepage": "https://www.algomo.com/docs/mcp/connect"
+    }
+  ]
+}

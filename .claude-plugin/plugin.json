@@ -1,0 +1,22 @@
+{
+  "name": "algomo",
+  "displayName": "Algomo",
+  "version": "1.0.0",
+  "description": "Configure and run Algomo's AI customer service and sales agent from your assistant",
+  "author": {
+    "name": "Algomo",
+    "url": "https://www.algomo.com"
+  },
+  "homepage": "https://www.algomo.com/docs/mcp/connect",
+  "repository": "https://github.com/algomo/mcp",
+  "license": "MIT",
+  "keywords": [
+    "customer-service",
+    "sales",
+    "ai-agent",
+    "live-chat",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.algomo.com/privacy-policy"
+}
