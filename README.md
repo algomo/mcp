@@ -56,6 +56,8 @@ Algomo's privacy policy: https://www.algomo.com/privacy-policy
 - `.cursor-plugin/plugin.json` and `mcp.json`: Cursor and Grok Build plugin manifest
 - `gemini-extension.json`: Gemini CLI extension manifest
 - `skills/algomo/SKILL.md`: agent skill
+- `llms-install.md`: install steps for AI coding agents such as Cline
+- `assets/logo-400.png`: 400x400 logo for directories
 - `glama.json`: Glama listing metadata
 
 The server itself is hosted by Algomo.
