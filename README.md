@@ -21,6 +21,10 @@ Add the URL as a custom connector or remote MCP server in Claude, ChatGPT, Curso
 
 The plugin adds the Algomo MCP server and the `algomo` skill. Run `/mcp` and sign in to Algomo when Claude Code asks.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=algomo&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.algomo.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 ### Gemini CLI
 
 ```
@@ -44,9 +48,10 @@ The plugin and the extension only add the remote server `https://mcp.algomo.com/
 | `algomo_publish` | Makes a session live, or discards it. Your client asks you first. |
 | `algomo_run` | Runs workflows, custom agents and test replies. |
 
-## Privacy
+## Privacy and support
 
-Algomo's privacy policy: https://www.algomo.com/privacy-policy
+- Privacy policy: https://www.algomo.com/privacy-policy
+- Support: https://www.algomo.com/contact-us
 
 ## Files in this repository
 
