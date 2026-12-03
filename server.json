@@ -3,9 +3,26 @@
   "name": "io.github.algomo/algomo",
   "title": "Algomo",
   "description": "Set up and run Algomo's AI customer service and sales agent from your AI assistant.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.algomo.com/docs/mcp/connect",
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.algomo.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.algomo.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/algomo/mcp",
+    "source": "github",
+    "id": "1482690221"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/algomo/mcp/main/assets/logo-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
   ]
 }
