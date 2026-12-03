@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "algomo": {
+      "url": "https://mcp.algomo.com/mcp"
+    }
+  }
+}
