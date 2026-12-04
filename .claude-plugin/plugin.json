@@ -10,13 +10,8 @@
   "homepage": "https://www.algomo.com/docs/mcp/connect",
   "repository": "https://github.com/algomo/mcp",
   "license": "MIT",
-  "keywords": [
-    "customer-service",
-    "sales",
-    "ai-agent",
-    "live-chat",
-    "mcp"
-  ],
+  "keywords": ["customer-service", "sales", "ai-agent", "live-chat", "mcp"],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.algomo.com/privacy-policy"
+  "privacyPolicyUrl": "https://www.algomo.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.algomo.com/terms-and-conditions"
 }
