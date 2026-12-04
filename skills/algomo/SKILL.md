@@ -24,16 +24,16 @@ The server has four tools. Each tool takes a JSON envelope with an `op` field, o
 | Tool | What it does |
 |---|---|
 | `algomo_read` | Reads the workspace. It never changes data. |
-| `algomo_edit` | Stages configuration changes in an edit session. |
+| `algomo_edit` | Stages configuration changes in an edit session. Messenger settings, tasks and onboarding answers take effect at once. |
 | `algomo_publish` | Makes the staged changes of a session live, or discards them. |
-| `algomo_run` | Runs workflows, custom agents and test replies. |
+| `algomo_run` | Runs workflows, custom agents, chatbot test replies and actions in the paired Algomo browser extension. Workflows can send emails or messages. |
 
 ## How to work
 
 1. Start with `{ "op": "info:me" }` on `algomo_read` to see the signed-in user and workspace.
 2. Send `{ "op": "schema" }` to list the available ops. Read the schema of an op before you use it.
 3. Send `{ "op": "setup:status" }` for a new workspace. Follow the next action that it gives.
-4. Make changes with `algomo_edit`. Changes stay in the edit session until the session is published.
+4. Make changes with `algomo_edit`. Configuration changes stay in the edit session until the session is published. Messenger settings, tasks and onboarding answers take effect at once.
 5. Test the staged agent with `algomo_run` before you publish.
 6. Show the user what changed. Ask the user before you call `algomo_publish`.
 

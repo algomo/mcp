@@ -44,9 +44,9 @@ The plugin and the extension only add the remote server `https://mcp.algomo.com/
 | Tool | What it does |
 |---|---|
 | `algomo_read` | Reads your workspace. It never changes data. |
-| `algomo_edit` | Stages configuration changes in an edit session. |
+| `algomo_edit` | Stages configuration changes in an edit session. Messenger settings, tasks and onboarding answers take effect at once. |
 | `algomo_publish` | Makes a session live, or discards it. Your client asks you first. |
-| `algomo_run` | Runs workflows, custom agents and test replies. |
+| `algomo_run` | Runs workflows, custom agents, chatbot test replies and actions in the paired Algomo browser extension. Workflows can send emails or messages. |
 
 ## Privacy and support
 
