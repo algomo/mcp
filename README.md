@@ -48,6 +48,15 @@ The plugin and the extension only add the remote server `https://mcp.algomo.com/
 | `algomo_publish` | Makes a session live, or discards it. Your client asks you first. |
 | `algomo_run` | Runs workflows, custom agents and test replies. |
 
+## Glama listing
+
+[![Algomo MCP server](https://glama.ai/mcp/servers/algomo/mcp/badges/score.svg)](https://glama.ai/mcp/servers/algomo/mcp)
+
+The Algomo MCP server is listed on Glama: https://glama.ai/mcp/servers/algomo/mcp. On that page you can:
+
+- browse the server's tools and check its quality score
+- test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Privacy and support
 
 - Privacy policy: https://www.algomo.com/privacy-policy
