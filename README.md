@@ -63,6 +63,7 @@ The plugin and the extension only add the remote server `https://mcp.algomo.com/
 - `skills/algomo/SKILL.md`: agent skill
 - `llms-install.md`: install steps for AI coding agents such as Cline
 - `assets/`: 400x400 logo for directories
+- `AGENTS.md`: instructions for AI coding agents that edit this repository
 - `glama.json`: Glama listing metadata
 
 The server itself is hosted by Algomo.
