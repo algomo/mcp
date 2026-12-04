@@ -62,7 +62,7 @@ The plugin and the extension only add the remote server `https://mcp.algomo.com/
 - `gemini-extension.json`: Gemini CLI extension manifest
 - `skills/algomo/SKILL.md`: agent skill
 - `llms-install.md`: install steps for AI coding agents such as Cline
-- `assets/logo-400.png`: 400x400 logo for directories
+- `assets/`: 400x400 logo for directories
 - `glama.json`: Glama listing metadata
 
 The server itself is hosted by Algomo.
