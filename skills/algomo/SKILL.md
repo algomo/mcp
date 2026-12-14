@@ -1,13 +1,13 @@
 ---
 name: algomo
-description: Set up and run Algomo's AI customer service and sales agent through the Algomo MCP server. Use when the user wants to configure their Algomo agent (knowledge, greetings, workflows, integrations, website messenger), test its replies, or publish changes.
-version: 1.0.0
+description: Set up and run Algomo's AI customer service and sales agent through the Algomo MCP server. Use when the user wants to read their Algomo workspace, configure their Algomo agent (knowledge, greetings, workflows, integrations, website messenger), run workflows or agents, test its replies, or publish changes.
+version: 1.0.1
 homepage: https://www.algomo.com/docs/mcp/connect
 ---
 
 # Algomo
 
-Algomo is an AI customer service and sales agent. The Algomo MCP server lets an AI assistant configure the agent: its knowledge, greetings, workflows, integrations and website messenger. The assistant can also test replies and publish changes.
+Algomo is an AI customer service and sales agent. The Algomo MCP server lets an AI assistant configure the agent: its knowledge, greetings, workflows, integrations and website messenger. The assistant can also read the workspace and its conversations, run workflows and custom agents, test replies, test the user's own website through the Algomo browser extension, and publish changes.
 
 ## Connect
 
@@ -25,8 +25,8 @@ The server has four tools. Each tool takes a JSON envelope with an `op` field, o
 |---|---|
 | `algomo_read` | Reads the workspace. |
 | `algomo_edit` | Creates, changes and deletes configuration in an edit session, and changes messenger settings, tasks and onboarding answers directly. |
-| `algomo_publish` | Makes the staged changes of a session live, or discards them. |
-| `algomo_run` | Runs workflows, custom agents and test replies, and tests the user's own website through the Algomo browser extension, only on sites the user turned it on for. |
+| `algomo_publish` | Makes the staged changes of a session live, or discards them, and writes data table rows live. |
+| `algomo_run` | Runs workflows, custom agents, test replies and test cases, and tests the user's own website through the Algomo browser extension, only on the websites listed in the workspace. |
 
 ## How to work
 

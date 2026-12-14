@@ -9,9 +9,9 @@ With the MCP server, your assistant can:
 - read your workspace: chatbots, workflows, custom agents, cards, knowledge-base pages, connectors, conversations and past workflow runs
 - create, change and delete configuration: knowledge, greetings, workflows, integrations and the website messenger. These changes are staged in an edit session and go live when the session is published.
 - change messenger settings, tasks and onboarding answers, which take effect immediately
-- publish an edit session, making its changes live, or discard it
+- publish an edit session, making its changes live, or discard it, and write data table rows live
 - run workflows and custom agents, which may send emails or messages as the workflow defines, and send test messages to a chatbot
-- with the optional Algomo browser extension, read and test pages of your own website, only in tabs on sites you turned the extension on for: it loads pages, runs scripts in them and sends requests from them as your signed-in browser, to learn how the site works and to try the chatbot there
+- with the optional Algomo browser extension, test your own website: on the websites listed in your Algomo workspace, and only in tabs you turned the extension on for, it loads pages, runs scripts in them and sends requests to the site as your signed-in browser, to learn how the site works and to try the chatbot there. It does nothing on any other site.
 
 ## Connect
 
@@ -44,7 +44,7 @@ The skill is in [`skills/algomo/SKILL.md`](skills/algomo/SKILL.md). It tells the
 
 ## What the plugin does
 
-The plugin and the extension only add the remote server `https://mcp.algomo.com/mcp` to your client, plus a skill with usage instructions. They run no local code. All requests go to Algomo's server, and only after you sign in with your Algomo account. The server acts with the permissions of your account.
+The Claude Code plugin, the Gemini CLI extension and the other manifests in this repository only add the remote server `https://mcp.algomo.com/mcp` to your client, plus a skill with usage instructions. They run no code on your machine. All requests go to Algomo's server, and only after you sign in with your Algomo account. The server acts with the permissions of your account.
 
 ## Tools
 
@@ -52,8 +52,8 @@ The plugin and the extension only add the remote server `https://mcp.algomo.com/
 |---|---|
 | `algomo_read` | Reads your workspace. |
 | `algomo_edit` | Creates, changes and deletes configuration in an edit session, and changes messenger settings, tasks and onboarding answers directly. |
-| `algomo_publish` | Makes a session's changes live, or discards them. Your client asks you first. |
-| `algomo_run` | Runs workflows, custom agents and test replies, and tests your website through the browser extension on sites you turned it on for. Your client asks you first. |
+| `algomo_publish` | Makes a session's changes live, or discards them, and writes data table rows live. Your client asks you first. |
+| `algomo_run` | Runs workflows, custom agents, test replies and test cases, and tests your website through the browser extension, only on the websites listed in your workspace. Your client asks you first. |
 
 ## Glama listing
 
