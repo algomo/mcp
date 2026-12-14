@@ -44,7 +44,7 @@ The skill is in [`skills/algomo/SKILL.md`](skills/algomo/SKILL.md). It tells the
 
 ## What the plugin does
 
-The Claude Code plugin, the Gemini CLI extension and the other manifests in this repository only add the remote server `https://mcp.algomo.com/mcp` to your client, plus a skill with usage instructions. They run no code on your machine. All requests go to Algomo's server, and only after you sign in with your Algomo account. The server acts with the permissions of your account.
+The manifests and the skill in this repository only add the remote server `https://mcp.algomo.com/mcp` to your client, with usage instructions. They run no code on your machine. All requests go to Algomo's server, and only after you sign in with your Algomo account. The server acts with the permissions of your account.
 
 ## Tools
 
