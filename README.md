@@ -78,7 +78,6 @@ The Algomo MCP server is listed on Glama: https://glama.ai/mcp/servers/algomo/mc
 - `gemini-extension.json`: Gemini CLI extension manifest
 - `skills/algomo/SKILL.md`: agent skill
 - `llms-install.md`: install steps for AI coding agents such as Cline
-- `assets/`: 400x400 logo for directories
 - `glama.json`: Glama listing metadata
 
 The server itself is hosted by Algomo.
