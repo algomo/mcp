@@ -7,6 +7,6 @@
   "homepage": "https://www.algomo.com/docs/mcp/connect",
   "repository": "https://github.com/algomo/mcp",
   "license": "MIT",
-  "logo": ".claude-plugin/icon.png",
+  "logo": "https://www.algomo.com/favicon.svg",
   "keywords": ["algomo", "customer-service", "sales", "ai-agent"]
 }
