@@ -23,10 +23,10 @@ The server has four tools. Each tool takes a JSON envelope with an `op` field, o
 
 | Tool | What it does |
 |---|---|
-| `algomo_read` | Reads the workspace. It never changes data. |
-| `algomo_edit` | Stages configuration changes in an edit session. |
+| `algomo_read` | Reads the workspace. |
+| `algomo_edit` | Creates, changes and deletes configuration in an edit session, and changes messenger settings, tasks and onboarding answers directly. |
 | `algomo_publish` | Makes the staged changes of a session live, or discards them. |
-| `algomo_run` | Runs workflows, custom agents and test replies. |
+| `algomo_run` | Runs workflows, custom agents and test replies, and tests the user's own website through the Algomo browser extension, only on sites the user turned it on for. |
 
 ## How to work
 
