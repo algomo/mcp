@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "algomo",
-      "source": "./",
+      "source": "./plugins/algomo",
       "description": "Configure and run Algomo's AI customer service and sales agent from your assistant",
       "category": "productivity",
       "homepage": "https://www.algomo.com/docs/mcp/connect"

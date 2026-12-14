@@ -72,8 +72,8 @@ The Algomo MCP server is listed on Glama: https://glama.ai/mcp/servers/algomo/mc
 ## Files in this repository
 
 - `server.json`: entry in the [MCP Registry](https://registry.modelcontextprotocol.io) (`io.github.algomo/algomo`)
-- `.claude-plugin/`: Claude Code plugin and marketplace manifests
-- `.mcp.json`: MCP server configuration for the plugin
+- `.claude-plugin/marketplace.json`: Claude Code marketplace manifest
+- `plugins/algomo/`: the Claude Code plugin (manifest, MCP server configuration, its own copy of the skill and its directory listing README)
 - `.cursor-plugin/plugin.json` and `mcp.json`: Cursor and Grok Build plugin manifest
 - `gemini-extension.json`: Gemini CLI extension manifest
 - `skills/algomo/SKILL.md`: agent skill
@@ -87,7 +87,8 @@ The server itself is hosted by Algomo.
 - Every manifest points at the same server URL, `https://mcp.algomo.com/mcp`. Change it in all of them or none.
 - Each manifest keeps the format of the client that reads it.
 - A push to `main` that changes `server.json` publishes to the MCP Registry, so every change to it raises its `version`.
-- The tool list matches the live server's `tools/list`.
+- The tool list matches the live server's `tools/list`, in this README, `skills/algomo/SKILL.md` and both files in `plugins/algomo/`.
+- `plugins/algomo/` is what the Claude plugin directory checks. Its text holds no commands, file names or setup steps; those live in this README.
 - No file holds secrets, tokens or personal data. The server uses OAuth.
 
 ## License
