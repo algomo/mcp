@@ -4,7 +4,14 @@ Set up and run [Algomo](https://www.algomo.com)'s AI customer service and sales 
 
 Algomo is a self-integrating AI customer service and sales agent. It connects to 1,900+ apps, answers from your live systems, and works on website chat, WhatsApp, Instagram, email and more.
 
-With the MCP server, your assistant can configure the agent: its knowledge, greetings, workflows, integrations and website messenger. It can also test replies and publish changes.
+With the MCP server, your assistant can:
+
+- read your workspace: chatbots, workflows, custom agents, cards, knowledge-base pages, connectors, conversations and past workflow runs
+- create, change and delete configuration: knowledge, greetings, workflows, integrations and the website messenger. These changes are staged in an edit session and go live when the session is published.
+- change messenger settings, tasks and onboarding answers, which take effect immediately
+- publish an edit session, making its changes live, or discard it, and write data table rows live
+- run workflows and custom agents, which may send emails or messages as the workflow defines, and send test messages to a chatbot
+- with the optional Algomo browser extension, test your own website: on the websites listed in your Algomo workspace, and only in tabs you turned the extension on for, it loads pages, runs scripts in them and sends requests to the site as your signed-in browser, to learn how the site works and to try the chatbot there. It does nothing on any other site.
 
 ## Connect
 
@@ -37,16 +44,16 @@ The skill is in [`skills/algomo/SKILL.md`](skills/algomo/SKILL.md). It tells the
 
 ## What the plugin does
 
-The plugin and the extension only add the remote server `https://mcp.algomo.com/mcp` to your client, plus a skill with usage instructions. They run no local code. All requests go to Algomo's server, and only after you sign in with your Algomo account. The server acts with the permissions of your account.
+The manifests and the skill in this repository only add the remote server `https://mcp.algomo.com/mcp` to your client, with usage instructions. They run no code on your machine. All requests go to Algomo's server, and only after you sign in with your Algomo account. The server acts with the permissions of your account.
 
 ## Tools
 
 | Tool | What it does |
 |---|---|
-| `algomo_read` | Reads your workspace. It never changes data. |
-| `algomo_edit` | Stages configuration changes in an edit session. |
-| `algomo_publish` | Makes a session live, or discards it. Your client asks you first. |
-| `algomo_run` | Runs workflows, custom agents and test replies. |
+| `algomo_read` | Reads your workspace. |
+| `algomo_edit` | Creates, changes and deletes configuration in an edit session, and changes messenger settings, tasks and onboarding answers directly. |
+| `algomo_publish` | Makes a session's changes live, or discards them, and writes data table rows live. Your client asks you first. |
+| `algomo_run` | Runs workflows, custom agents, test replies and test cases, and tests your website through the browser extension, only on the websites listed in your workspace. Your client asks you first. |
 
 ## Glama listing
 
@@ -72,10 +79,17 @@ The Algomo MCP server is listed on Glama: https://glama.ai/mcp/servers/algomo/mc
 - `skills/algomo/SKILL.md`: agent skill
 - `llms-install.md`: install steps for AI coding agents such as Cline
 - `assets/`: 400x400 logo for directories
-- `AGENTS.md`: instructions for AI coding agents that edit this repository
 - `glama.json`: Glama listing metadata
 
 The server itself is hosted by Algomo.
+
+## Contributing
+
+- Every manifest points at the same server URL, `https://mcp.algomo.com/mcp`. Change it in all of them or none.
+- Each manifest keeps the format of the client that reads it.
+- A push to `main` that changes `server.json` publishes to the MCP Registry, so every change to it raises its `version`.
+- The tool list matches the live server's `tools/list`.
+- No file holds secrets, tokens or personal data. The server uses OAuth.
 
 ## License
 
