@@ -3,7 +3,7 @@
   "name": "io.github.algomo/algomo",
   "title": "Algomo",
   "description": "Set up and run Algomo's AI customer service and sales agent from your AI assistant.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://www.algomo.com/docs/mcp/connect",
   "remotes": [
     {
@@ -18,10 +18,10 @@
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/algomo/mcp/main/.claude-plugin/icon.png",
-      "mimeType": "image/png",
+      "src": "https://www.algomo.com/favicon.svg",
+      "mimeType": "image/svg+xml",
       "sizes": [
-        "512x512"
+        "any"
       ]
     }
   ]
