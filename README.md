@@ -1,6 +1,6 @@
 # Algomo MCP server
 
-Set up and run [Algomo](https://www.algomo.com)'s AI customer service and sales agent from your AI assistant.
+Set up and run [Algomo](https://www.algomo.com/?utm_source=github&utm_medium=referral&utm_campaign=mcp_readme)'s AI customer service and sales agent from your AI assistant.
 
 Algomo is a self-integrating AI customer service and sales agent. It connects to 1,900+ apps, answers from your live systems, and works on website chat, WhatsApp, Instagram, email and more.
 
@@ -18,7 +18,7 @@ With the MCP server, your assistant can:
 - **Server URL:** `https://mcp.algomo.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth. You sign in with your Algomo account. No API key needed.
 
-Add the URL as a custom connector or remote MCP server in Claude, ChatGPT, Cursor or any MCP client. Step-by-step guide: https://www.algomo.com/docs/mcp/connect
+Add the URL as a custom connector or remote MCP server in Claude, ChatGPT, Cursor or any MCP client. Step-by-step guide: https://www.algomo.com/docs/mcp/connect?utm_source=github&utm_medium=referral&utm_campaign=mcp_readme
 
 ### Claude Code
 
